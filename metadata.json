@@ -1,0 +1,5 @@
+{
+  "name": "Math Quiz Architect",
+  "description": "A professional tool for generating high-quality Linear Algebra quizzes in LaTeX format using Gemini AI.",
+  "requestFramePermissions": []
+}
